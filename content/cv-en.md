@@ -3,7 +3,7 @@ Frontend Engineer
 
 Email: a3216lucy@gmail.com | Taipei, Taiwan
 
-[GitHub](https://github.com/a3216lucy) | [GitLab](https://gitlab.com/Kimi_Lai) | [Blog](https://a3216lucy.github.io/)
+[GitHub](https://github.com/a3216lucy) | [GitLab](https://gitlab.com/Kimi_Lai) | [Blog](https://a3216lucy.github.io/) | [LinkedIn](https://www.linkedin.com/in/kimilai)
 
 ---
 
@@ -50,7 +50,7 @@ Independently owned frontend architecture and development across government agen
 - Built real-time tracking and alerting via SignalR, improving overall monitoring efficiency.
 
 **Large State-Owned Enterprise / Power Retailer Client | Corporate Website (Public + Admin)**
-- Used Angular 20, PrimeNG 20, and NgRx (Store) to own the responsive public site and admin backend, the company's first production use of this new tech stack template.
+- Used Angular 20, PrimeNG 20, and NgRx (Store), with an Nx Monorepo architecture to manage shared components and API models across the public site and admin backend, the company's first production use of this new tech stack template.
 - Validated and implemented technical feasibility for custom requirements, including e-bill layout editing/printing and dynamic, sortable custom data tables.
 - Supported the internal frontend template team in debugging and provided solutions, successfully driving adoption of the new stack company-wide and improving subsequent project development efficiency by 20%.
 
@@ -81,7 +81,7 @@ Led a 3-5 person frontend team, owning task allocation, schedule management, and
 
 ---
 
-### Development Intern | iMonCloud Technology Co., Ltd. | Remote | Jun 2021 - Jan 2022
+### Development Intern | Imonology Inc. | Remote | Jun 2021 - Feb 2022
 
 - Developed APIs and frontend features using Node.js and ES6+ JavaScript, and introduced BDD automated testing with Cucumber and Jest.
 - Improved automated test coverage, reducing the defect rate by 15%, raising overall development efficiency by 25%, and saving roughly 20% in later maintenance time.

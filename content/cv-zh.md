@@ -3,7 +3,7 @@
 
 Email：a3216lucy@gmail.com ｜ 台北市，台灣
 
-[GitHub](https://github.com/a3216lucy) ｜ [GitLab](https://gitlab.com/Kimi_Lai) ｜ [Blog](https://a3216lucy.github.io/)
+[GitHub](https://github.com/a3216lucy) ｜ [GitLab](https://gitlab.com/Kimi_Lai) ｜ [Blog](https://a3216lucy.github.io/) ｜ [LinkedIn](https://www.linkedin.com/in/kimilai)
 
 ---
 
@@ -50,7 +50,7 @@ Email：a3216lucy@gmail.com ｜ 台北市，台灣
 - 透過 SignalR 建置即時動態追蹤與告警功能，提升系統整體監控效率。
 
 **大型公營企業／售電業客戶｜企業官網（前後台）**
-- 使用 Angular 20、PrimeNG 20 與 NgRx（Store）負責前台 RWD 響應式網頁開發與後台管理系統，為公司首個導入此新技術模板的實戰專案。
+- 使用 Angular 20、PrimeNG 20 與 NgRx（Store），並以 Nx Monorepo 架構管理前後台共用元件與 API model，負責前台 RWD 響應式網頁開發與後台管理系統，為公司首個導入此新技術模板的實戰專案。
 - 針對客製化需求進行技術可行性驗證與實作，包含網頁電子帳單排版編輯列印、動態表格自訂欄位與排序等功能。
 - 協助公司內部前端模板團隊排查問題並提供解法，成功推動新技術模板在公司內部落地，提升後續專案開發效率 20%。
 
@@ -81,7 +81,7 @@ Email：a3216lucy@gmail.com ｜ 台北市，台灣
 
 ---
 
-### 開發實習生｜意門科技股份有限公司｜遠端｜2021.06 - 2022.01
+### 開發實習生｜意門科技股份有限公司｜遠端｜2021.06 - 2022.02
 
 - 使用 Node.js 與 ES6+ JavaScript 開發 API 與前端功能，並採用 Cucumber 與 Jest 導入 BDD 自動化測試流程。
 - 提升自動化測試涵蓋率，使產品開發錯誤率降低 15%，整體開發效率提升 25%，節省約 20% 後期維護時間。
